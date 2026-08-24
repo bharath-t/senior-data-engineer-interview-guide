@@ -229,6 +229,11 @@ Question form: *"Fact table grows 2 TB/day — how do you partition?"* The answe
 
 Design each cold (whiteboard/out loud), then compare. These mirror the actual modeling-round prompts.
 
+> **Deeper reps by domain:** [`data_modeling_practice/`](data_modeling_practice/) has one doc
+> each for ride-hailing, food delivery, streaming, cloud storage, and social media — same
+> scope→clarify→facts→dims→gotcha drill format as this section, one level more worked-out per
+> domain, two companies compared per doc.
+
 ### UC1 — E-commerce: pricing over time, orders, returns
 
 **The trap:** "If a product's price changes, how do historical orders stay correct?"

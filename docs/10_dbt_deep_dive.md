@@ -671,7 +671,7 @@ from {{ ref('fct_orders') }}
 
 ### Context
 
-apollo is Goldman Sachs's dbt warehouse: 200+ dbt models on Aurora Postgres, orchestrated entirely by AWS Step Functions — not dbt Cloud. This is a common real-world setup and interviewers will probe it.
+apollo is a real dbt warehouse: 200+ dbt models on Aurora Postgres, orchestrated entirely by AWS Step Functions — not dbt Cloud. This is a common real-world setup and interviewers will probe it.
 
 ### Running dbt outside dbt Cloud
 

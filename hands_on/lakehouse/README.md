@@ -11,7 +11,7 @@ Runnable companion to [docs/11_lakehouse_table_formats.md](../../docs/11_lakehou
 ## Startup
 
 ```bash
-cd /Users/bharaththati/ws/claude_projects/interview_checklist/hands_on/lakehouse
+cd hands_on/lakehouse
 
 docker compose up -d
 docker compose ps

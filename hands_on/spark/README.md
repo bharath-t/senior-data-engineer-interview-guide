@@ -8,7 +8,7 @@
 ## Startup
 
 ```bash
-cd /Users/bharaththati/ws/claude_projects/interview_checklist/hands_on/spark
+cd hands_on/spark
 
 # Pull image and start (first pull ~2 GB, takes a few minutes)
 docker compose up -d

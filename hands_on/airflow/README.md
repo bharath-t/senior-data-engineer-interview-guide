@@ -35,7 +35,7 @@ hands_on/airflow/
 ## Start the stack
 
 ```bash
-cd /Users/bharaththati/ws/claude_projects/interview_checklist/hands_on/airflow
+cd hands_on/airflow
 
 # Create log and plugin dirs (first time only)
 mkdir -p logs plugins

@@ -1,6 +1,6 @@
 # Interview Checklist — Senior / Lead Data Engineer
 
-> **How to use this repo:** Start with **[docs/00_quick_reference.md](docs/00_quick_reference.md)** — the 10-minute warm-up across every topic, with links into the deep docs. For the **shape of the actual interview**, read **[docs/22_interview_loop_l6.md](docs/22_interview_loop_l6.md)** — the L6 loop map (rounds, question banks, what each probes, and which doc preps it). Then pick a study session, follow the recommended order below, and do the hands-on exercises when the doc tells you to. Each doc is self-contained — you can also jump straight to the topic you are weakest on. Skim 00 again right before any interview.
+> **How to use this repo:** Start with **[docs/00_quick_reference.md](docs/00_quick_reference.md)** — the 10-minute warm-up across every topic, with links into the deep docs. Then pick a study session, follow the recommended order below, and do the hands-on exercises when the doc tells you to. Each doc is self-contained — you can also jump straight to the topic you are weakest on. Skim 00 again right before any interview.
 
 ---
 
@@ -37,19 +37,12 @@
 | 17 | [docs/17_de_system_design_framework.md](docs/17_de_system_design_framework.md) | DE-specific system design: the 6-step framework, requirements gathering, back-of-envelope for data volume, batch vs streaming, Lambda vs Kappa, medallion modeling, file formats, data quality, backfills | Reference |
 | 18 | [docs/18_data_architecture_platform.md](docs/18_data_architecture_platform.md) | **Data architecture & platform** (the senior/lead layer): reference platform architecture, governance/catalog/lineage, data contracts & schema management, data quality as a system, observability/SLAs, multi-tenancy & cost, centralized vs lakehouse vs data mesh | Reference |
 | 19 | [docs/19_product_analytical_sense.md](docs/19_product_analytical_sense.md) | **Product & analytical sense for DEs** (Meta/Netflix gap): defining metrics, the metric-drop RCA framework, designing data behind a product, experimentation/A-B testing, QoE/streaming metrics | Reference |
-| 20 | [docs/20_behavioral_star.md](docs/20_behavioral_star.md) | STAR story bank for 8 competencies mapped to your real projects, **plus the Amazon Leadership Principles overlay** (LP→story map, drafted stories for Dive Deep / Highest Standards / Invent & Simplify / Earn Trust / Think Big / Frugality / Disagree & Commit / Hire & Develop, and Bar Raiser prep) | Reference |
-| 21 | [docs/21_resume_talking_points.md](docs/21_resume_talking_points.md) | "Walk me through &lt;project&gt;" prep for yuno, dejavu, daxter, docket, purchase-register, apollo, rave — architecture, scale, tradeoffs, follow-ups | Reference |
-| 22 | [docs/22_interview_loop_l6.md](docs/22_interview_loop_l6.md) | **The L6 loop map.** All 7 rounds, the real per-round question bank, what each question is *probing*, the "LPs in every round" warning, Bar Raiser veto, and a round→prep-doc coverage map | Reference |
-| 23 | [docs/23_negotiation_and_hr.md](docs/23_negotiation_and_hr.md) | **HR screen, comp negotiation & reverse questions**: golden rules of comp talk, handling the current-CTC anchor, full recruiter-call script (expectations, band pushback, using a competing offer, offer-stage counter), and the scored "do you have questions for me?" close — India-market calibrated | Reference |
-| 24 | [docs/24_security_incident_rave.md](docs/24_security_incident_rave.md) | **The security-incident story** (rave test environment, Goldman Sachs) — told at three lengths, with an observed-vs-inferred table so you never overclaim, the symptom-vs-persistence core, two competing hypotheses and the CloudTrail signal that separates them, follow-ups incl. the forensic-evidence lesson, and a "what not to say" list | Reference |
 
 ---
 
 ## Recommended Study Order
 
 Work through this order if you have 5–7 days. It builds from foundations to specialisms, then wraps with the interview layer.
-
-> **Read [22 — L6 Loop Map](docs/22_interview_loop_l6.md) first** (≈15 min) so you know what each round tests before you study for it.
 
 | Day | Doc(s) | Why this order |
 |-----|--------|----------------|
@@ -61,9 +54,9 @@ Work through this order if you have 5–7 days. It builds from foundations to sp
 | Day 6 | 11 Lakehouse Table Formats + hands_on/lakehouse (+ aws_iceberg / aws_hudi) + 12 Streaming + 13 JSON Ingestion | Run the Delta lab, then learn where Iceberg/Hudi win. High-ROI senior/lead topic. 12 (streaming semantics — the biggest gap) and 13 (raw→bronze ingestion) build straight on the lakehouse sink |
 | Day 7 | 14 AWS Refresher + 15 Databricks (if the JD needs it) | Re-anchor service knowledge; tie it back to the Spark/Airflow/lakehouse labs you just ran. 15 is the AWS→Databricks translation for mandatory-Databricks JDs |
 | Day 8 | 16 SWE System Design + 17 DE System Design + 18 Data Architecture & Platform | 16 = SWE fundamentals (CAP, sharding, caching); 17 = the DE-specific 6-step framework; 18 = the platform/architecture layer (governance, contracts, DQ-as-system, observability, cost, data mesh). Back-of-envelope in 16/17 — QPS vs events/bytes-per-day |
-| Day 9 | 20 Behavioral STAR (+ LP overlay §5, cross-company map §6) + 21 Resume + 19 Product & Analytical Sense | Rehearse stories out loud (2 min). Map to LPs (§5) and re-key for Netflix/Meta/Uber (§6); **fill in the `DRAFTED BY CLAUDE` stories**. Then drill **19** — defining metrics + the metric-drop RCA framework (the Meta/Netflix analytical-sense round) |
+| Day 9 | 19 Product & Analytical Sense | Drill defining metrics + the metric-drop RCA framework (the Meta/Netflix analytical-sense round) |
 
-> **Short on time?** Do 01 (DE), 02 (Data Modeling), 07 (Spark), 17 (DE System Design), and 20 (Behavioral + LP overlay) minimum — and skim 22 to know the loop shape. Those cover the widest surface area for senior DE loops, and 17/02 are the rounds most candidates under-prepare for.
+> **Short on time?** Do 01 (DE), 02 (Data Modeling), 07 (Spark), and 17 (DE System Design) minimum. Those cover the widest surface area for senior DE loops, and 17/02 are the rounds most candidates under-prepare for.
 
 ---
 
