@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow runtime state (task/scheduler logs, local db, pids)
+hands_on/airflow/logs/
+airflow.db
+*.pid
+
+# Spark/Hive runtime state (Derby metastore, warehouse output, checksums)
+hands_on/spark/metastore_db/
+hands_on/spark/spark-warehouse/
+derby.log
+*.crc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Personal/sensitive prep material — not meant for the shared remote
+CLAUDE.md
+TODO.md
+docs/20_behavioral_star.md
+docs/21_resume_talking_points.md
+docs/22_interview_loop_l6.md
+docs/23_negotiation_and_hr.md
+sample_interview_loops/

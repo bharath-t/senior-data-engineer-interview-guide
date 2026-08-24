@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  lakehouse-notebook:
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    container_name: lakehouse_lab
+    ports:
+      - "8888:8888"   # Jupyter Lab
+      - "4040:4040"   # Spark UI (appears after first SparkSession starts)
+    environment:
+      JUPYTER_TOKEN: "lakehouse"
+    volumes:
+      - ./:/home/jovyan/work
+      # Cache the downloaded Delta jars between runs so the first cell is slow only once
+      - ivy-cache:/home/jovyan/.ivy2
+    working_dir: /home/jovyan/work
+    restart: unless-stopped
+
+volumes:
+  ivy-cache:

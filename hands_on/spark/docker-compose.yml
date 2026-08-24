@@ -1,0 +1,27 @@
+services:
+  spark-notebook:
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    container_name: spark_lab
+    # Start as root so the mounted startup hook (docker/20-worker-dir.sh) can create the
+    # local-cluster worker dir needed by 17_oom_driver_executor Part B — standalone workers
+    # hardcode $SPARK_HOME/work. The entrypoint then drops to jovyan as usual.
+    user: root
+    ports:
+      - "8888:8888"   # Jupyter Lab
+      - "4040:4040"   # Spark UI (appears after first SparkSession starts)
+      - "4041:4041"   # Second SparkSession if you open two notebooks
+    environment:
+      JUPYTER_TOKEN: "spark"
+      SPARK_OPTS: >
+        --master local[*]
+        --conf spark.ui.port=4040
+        --conf spark.ui.enabled=true
+        --conf spark.sql.adaptive.enabled=true
+        --conf spark.sql.shuffle.partitions=200
+        --conf spark.driver.memory=2g
+        --conf spark.executor.memory=2g
+    volumes:
+      - ./:/home/jovyan/work
+      - ./docker/20-worker-dir.sh:/usr/local/bin/start-notebook.d/20-worker-dir.sh:ro
+    working_dir: /home/jovyan/work
+    restart: unless-stopped
